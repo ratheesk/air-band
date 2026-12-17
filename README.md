@@ -15,8 +15,8 @@ Hand tracking, sound synthesis and graphics all run in the browser, so it works 
 Requires [Node.js](https://nodejs.org) 16 or newer. There are no npm dependencies to install for running the app.
 
 ```bash
-git clone <this-repo-url>
-cd <repo-folder>
+git clone https://github.com/ratheesk/air-band.git
+cd air-band
 npm start
 ```
 

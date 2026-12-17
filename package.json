@@ -1,5 +1,5 @@
 ﻿{
-  "name": "air-kit",
+  "name": "air-band",
   "version": "1.0.0",
   "description": "Play drums and piano in the air with hand gestures. Runs fully offline in the browser.",
   "main": "server.js",
