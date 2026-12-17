@@ -7,7 +7,7 @@
 // (a) spending headroom only on frequencies small speakers can reproduce,
 // (b) energy in the 1-5kHz band ears are most sensitive to, and
 // (c) longer sustain (ears judge loudness over ~300ms, not the peak).
-export const AUDIO_VERSION = 'v7';
+export const AUDIO_VERSION = 'v8';
 const DRIVE = 4.5;
 
 export class DrumKit {

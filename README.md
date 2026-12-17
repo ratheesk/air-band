@@ -1,4 +1,4 @@
-# Air Kit: gesture-controlled drums & piano
+# Air Band: gesture-controlled drums & piano
 
 Play a realistic drum kit or a grand-piano keyboard **in the air**, using only your webcam and your hands.
 Hand tracking, sound synthesis and graphics all run in the browser, so it works **fully offline** and your video never leaves the device.

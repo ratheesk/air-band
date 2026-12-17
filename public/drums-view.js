@@ -105,7 +105,7 @@ function kick() {
     el('g', { class: 'head' },
       el('circle', { r: 89, fill: 'url(#g-kick-head)' }),
       el('text', { y: -8, 'text-anchor': 'middle', 'font-family': 'Bahnschrift, Arial Narrow, sans-serif', 'font-weight': 700, 'font-size': 34, 'letter-spacing': 6, fill: '#f3efe6' }, 'AIR'),
-      el('text', { y: 26, 'text-anchor': 'middle', 'font-family': 'Bahnschrift, Arial Narrow, sans-serif', 'font-weight': 700, 'font-size': 34, 'letter-spacing': 6, fill: '#ff4d2e' }, 'KIT'),
+      el('text', { y: 26, 'text-anchor': 'middle', 'font-family': 'Bahnschrift, Arial Narrow, sans-serif', 'font-weight': 700, 'font-size': 34, 'letter-spacing': 4, fill: '#ff4d2e' }, 'BAND'),
       el('circle', { cx: 48, cy: 48, r: 14, fill: '#000', stroke: 'url(#g-rod)', 'stroke-width': 3 }),
       el('ellipse', { cx: -38, cy: -48, rx: 34, ry: 12, fill: '#fff', opacity: .12, transform: 'rotate(-30 -38 -48)' }),
       el('circle', { class: 'flash', r: 89, fill: 'url(#g-flash)', opacity: 0 }),

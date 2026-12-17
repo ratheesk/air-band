@@ -1,7 +1,7 @@
 // Offline support. App code is network-first (so updates show up immediately when
 // the server is running) and falls back to the cache when offline. The large
 // model + WASM files are cache-first since they never change.
-const CACHE = 'airkit-v7';
+const CACHE = 'airband-v8';
 const ASSETS = [
   './', 'index.html', 'style.css', 'app.js', 'audio.js', 'piano-audio.js', 'svg.js', 'drums-view.js', 'piano-view.js', 'manifest.webmanifest', 'icon.svg',
   'vendor/vision_bundle.mjs',

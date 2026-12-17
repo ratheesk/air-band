@@ -378,7 +378,7 @@ if ('serviceWorker' in navigator) {
 }
 
 // Test hook: lets automated checks feed synthetic landmarks and read state.
-window.__airkit = { get notes() { return [...noteRefs.keys()].sort(); }, setMode };
+window.__airband = { get notes() { return [...noteRefs.keys()].sort(); }, setMode };
 $('ver').textContent = AUDIO_VERSION;
 document.body.dataset.mode = mode;
 resize();

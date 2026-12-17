@@ -29,5 +29,5 @@ http.createServer((req, res) => {
     fs.createReadStream(file).pipe(res);
   });
 }).listen(PORT, '127.0.0.1', () => {
-  console.log(`Air Kit running at http://localhost:${PORT}`);
+  console.log(`Air Band running at http://localhost:${PORT}`);
 });
